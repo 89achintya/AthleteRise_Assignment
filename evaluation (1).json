@@ -1,0 +1,22 @@
+{
+  "Footwork": {
+    "score": 1,
+    "feedback": "Keep front foot roughly aligned to target; slight open is okay."
+  },
+  "Head Position": {
+    "score": 9,
+    "feedback": "Aim to keep head stacked over the front knee at impact."
+  },
+  "Swing Control": {
+    "score": 8,
+    "feedback": "Maintain elbow height ~100\u2013150\u00b0 through downswing."
+  },
+  "Balance": {
+    "score": 1,
+    "feedback": "Neutral-to-forward spine lean (~5\u201325\u00b0) improves stability."
+  },
+  "Follow-through": {
+    "score": 8,
+    "feedback": "Finish high and controlled; avoid falling over."
+  }
+}
